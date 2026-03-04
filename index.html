@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Уникальные места Казахстана</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Уникальные места природы Казахстана</h1>
+</header>
+
+<!-- Навигационные вкладки -->
+<nav class="tabs">
+    <button class="tab-btn active-tab" data-tab="carousel">Фото-карусель</button>
+    <button class="tab-btn" data-tab="history">История</button>
+    <button class="tab-btn" data-tab="about">О нас</button>
+</nav>
+
+<!-- ===== ВКЛАДКА 1: КАРУСЕЛЬ ===== -->
+<section id="carousel" class="tab-content active-content">
+
+    <div class="slider">
+
+        <div class="slide active">
+            <img src="images/c.jpg" alt="Чарынский каньон">
+            <div class="caption">Чарынский каньон</div>
+        </div>
+
+        <div class="slide">
+            <img src="images/o.jpg" alt="Кольсайские озёра">
+            <div class="caption">Кольсайские озёра</div>
+        </div>
+
+        <div class="slide">
+            <img src="images/b.jpg" alt="Бурабай">
+            <div class="caption">Бурабай</div>
+        </div>
+
+        <div class="slide">
+            <img src="images/sb.jpg" alt="Поющий бархан">
+            <div class="caption">Поющий бархан</div>
+        </div>
+
+        <div class="slide">
+            <img src="images/kos.jpg" alt="Байконур">
+            <div class="caption">Байконур</div>
+        </div>
+
+        <div class="slide">
+            <img src="images/h.jpg" alt="Хан-Тенгри">
+            <div class="caption">Хан-Тенгри</div>
+        </div>
+
+        <button class="prev">❮</button>
+        <button class="next">❯</button>
+
+    </div>
+
+    <div class="dots">
+        <span class="dot active-dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+
+</section>
+
+<!-- ===== ВКЛАДКА 2 ===== -->
+<section id="history" class="tab-content">
+    <div class="text-block">
+        <h2>История уникальных мест</h2>
+        <p>
+            Казахстан славится своей богатой природой и древней историей.
+            Чарынский каньон формировался миллионы лет,
+            Бурабай окутан легендами,
+            а Байконур стал символом космической эры.
+        </p>
+    </div>
+</section>
+
+<!-- ===== ВКЛАДКА 3 ===== -->
+<section id="about" class="tab-content">
+    <div class="text-block">
+        <h2>О проекте</h2>
+        <p>
+            Этот сайт создан в учебных целях.
+            Проект демонстрирует работу HTML, CSS и JavaScript,
+            а также реализацию карусели изображений.
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2026 | Природа Казахстана
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

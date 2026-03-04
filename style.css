@@ -1,0 +1,129 @@
+/* ===== ОБЩЕЕ ===== */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+header, footer {
+    text-align: center;
+    padding: 20px;
+    background: #3A5F45;
+    color: white;
+}
+
+/* ===== ВКЛАДКИ ===== */
+
+.tabs {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.tab-btn {
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    cursor: pointer;
+    background: #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.tab-btn:not(.active-tab):hover {
+    background: #3A5F45;
+    color: white;
+}
+
+.active-tab {
+    background: #3A5F45;
+    color: white;
+    font-weight: bold;
+}
+
+.tab-content {
+    display: none;
+}
+
+.active-content {
+    display: block;
+}
+
+/* ===== ТЕКСТ ===== */
+
+.text-block {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 15px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* ===== КАРУСЕЛЬ ===== */
+
+.slider {
+    position: relative;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.slide {
+    display: none;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.caption {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+/* ===== ТОЧКИ ===== */
+
+.dots {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.dot {
+    height: 12px;
+    width: 12px;
+    background: #bbb;
+    display: inline-block;
+    border-radius: 50%;
+    margin: 0 4px;
+    cursor: pointer;
+}
+
+.active-dot {
+    background: #3A5F45;
+}
